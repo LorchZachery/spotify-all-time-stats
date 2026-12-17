@@ -1,0 +1,18 @@
+{
+  "name": "spotify-all-time-stats",
+  "owner": {
+    "name": "Lorch Labs LLC",
+    "url": "https://lorchlabs.com"
+  },
+  "metadata": {
+    "description": "Spotify all-time stats skill: Wrapped-style stats for all time or any year from your Spotify extended streaming history."
+  },
+  "plugins": [
+    {
+      "name": "spotify-all-time-stats",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Spotify all-time stats from your data download: top artists and songs of all time, minutes, year-by-year, play counts for any song, a shareable page and CSV export."
+    }
+  ]
+}
