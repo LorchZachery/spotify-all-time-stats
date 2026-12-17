@@ -1,11 +1,11 @@
 ---
 name: spotify-all-time-stats
-description: Spotify all-time stats from your own Spotify data download, like Wrapped for any period. Reads the my_spotify_data.zip (Extended Streaming History or the one-year Account data) with tested scripts and reports top artists, top songs of all time, albums, podcasts and audiobooks, total minutes, plays per year with each year's number one, new artists per year, listening by hour and weekday, longest streak, biggest day, skip and shuffle rates, and how many times you played any song or artist. Makes a shareable HTML page with a story-size image, and exports the full history to CSV for Excel. Use when someone asks for Spotify all-time stats, Spotify Wrapped all time or for a past year, my most played songs of all time, how many times have I listened to a song, how many minutes have I listened on Spotify, to analyze or view Spotify extended streaming history, what's in my Spotify data request, or has Streaming_History_Audio JSON files. Works offline; nothing is uploaded.
+description: Spotify all-time stats from your own Spotify data download, like Wrapped for any period. Reads the my_spotify_data.zip (Extended Streaming History or the one-year Account data) with tested scripts and reports top artists, top songs of all time, albums, podcasts and audiobooks, total minutes, plays per year with each year's number one, new artists per year, listening by hour and weekday, longest streak, biggest day, skip and shuffle rates, and how many times you played any song or artist. Makes a shareable HTML page with a story-size image, and exports the full history to CSV for Excel. Use when someone asks for Spotify all-time stats, Spotify Wrapped all time stats or for a past year, their Spotify listening history, my most played songs of all time, how many times have I listened to a song, how many minutes have I listened on Spotify, to analyze or view Spotify extended streaming history, what's in my Spotify data request, or has Streaming_History_Audio JSON files. Works offline; nothing is uploaded.
 license: MIT
 compatibility: Python 3.9+ standard library. Works offline. Named time zones on Windows need the tzdata package; fixed offsets like -05:00 always work.
 metadata:
   author: Lorch Labs LLC
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Spotify All-Time Stats
