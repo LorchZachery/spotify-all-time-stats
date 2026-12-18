@@ -10,6 +10,14 @@ Not affiliated with or endorsed by Spotify.
 
 **Guide and FAQ:** [lorchlabs.com/skills/spotify-all-time-stats](https://lorchlabs.com/skills/spotify-all-time-stats)
 
+**Quick install** for Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and other agents:
+
+```bash
+npx skills add LorchZachery/spotify-all-time-stats
+```
+
+The Claude Code plugin, Claude.ai and ChatGPT steps are under [Install](#install).
+
 ## Questions it answers
 
 ### Does Spotify have a listening history?
@@ -51,20 +59,20 @@ Go to **spotify.com/account/privacy**, find **Download your data**, tick **Exten
 
 ## Install
 
-### Claude Code
-
-```text
-/plugin marketplace add LorchZachery/spotify-all-time-stats
-/plugin install spotify-all-time-stats@spotify-all-time-stats
-```
-
-### Codex, Cursor, GitHub Copilot, Gemini CLI and other agents
+### Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and other agents
 
 ```bash
 npx skills add LorchZachery/spotify-all-time-stats
 ```
 
 This uses the open-source [`skills`](https://github.com/vercel-labs/skills) installer (needs Node.js) and asks which agents to install for.
+
+### Claude Code plugin
+
+```text
+/plugin marketplace add LorchZachery/spotify-all-time-stats
+/plugin install spotify-all-time-stats@spotify-all-time-stats
+```
 
 ### Claude.ai and the Claude desktop app
 
