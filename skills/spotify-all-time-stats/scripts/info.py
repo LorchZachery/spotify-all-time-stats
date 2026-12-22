@@ -15,10 +15,13 @@ import spotifykit as sk  # noqa: E402
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("paths", nargs="+", help="The Spotify .zip, the unzipped folder, or its .json files")
+    ap.add_argument("paths", nargs="*", help="The Spotify .zip, the unzipped folder, or its .json files")
     ap.add_argument("--tz", default="UTC", help="Your time zone, for the dates and per-year counts (default UTC)")
     ap.add_argument("--json", action="store_true", help="JSON output")
     args = ap.parse_args()
+    if not args.paths:
+        import find_files
+        return find_files.main(["--json"] if args.json else [])
     tz = sk.get_tz(args.tz)
     plays, rep = sk.load(args.paths)
     kinds = {}
@@ -82,4 +85,7 @@ def main():
 
 
 if __name__ == "__main__":
+    for _s in (sys.stdout, sys.stderr):  # Windows pipes default to cp1252, which can't print emoji
+        if hasattr(_s, "reconfigure"):
+            _s.reconfigure(encoding="utf-8", errors="replace")
     sk.run(main)
