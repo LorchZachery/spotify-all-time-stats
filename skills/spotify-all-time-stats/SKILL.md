@@ -5,7 +5,7 @@ license: MIT
 compatibility: Python 3.9+ standard library. Works offline. Named time zones on Windows need the tzdata package; fixed offsets like -05:00 always work.
 metadata:
   author: Lorch Labs LLC
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Spotify All-Time Stats
@@ -28,7 +28,9 @@ Read `references/getting-your-data.md`. In short: spotify.com/account/privacy > 
 
 ## Running the scripts
 
-Scripts live in `scripts/` next to this file and need only Python 3.9+. Every script takes the `.zip` itself, the unzipped folder, or the `.json` files, plus `--tz` and `--json`; `stats.py`, `lookup.py`, `report.py` and `export.py` also take `--year`, `--from`, `--to`, `--min-seconds` and `--exclude-private`. All have `--help`. Output folders are created if needed. Exit code 0 is success, 1 is bad input (the message says why).
+Scripts live in `scripts/` next to this file and need only Python 3.9+. Every script takes the `.zip` itself, the unzipped folder, or the `.json` files, plus `--tz` and `--json`; `stats.py`, `lookup.py`, `report.py` and `export.py` also take `--year`, `--from`, `--to`, `--min-seconds` and `--exclude-private`. All have `--help`. Output folders are created if needed. Exit code 0 is success, 1 is bad input (the message says why). On Windows, use `py` (or `python`) if `python3` isn't found.
+
+**The user didn't say where the file is?** Don't ask for a path. Run `info.py` with no file (or `find_files.py`, with a folder to look in another place): it lists the likely files in Downloads, Desktop and Documents, newest first, with the next command. Name the one you are about to use, so the user can say if it's the wrong one. It reads only file names and the names inside zips.
 
 Negative offsets need `=`: `--tz=-05:00`. Named zones (`--tz America/New_York`) are better because they handle daylight saving time.
 

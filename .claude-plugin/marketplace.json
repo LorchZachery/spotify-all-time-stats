@@ -11,7 +11,7 @@
     {
       "name": "spotify-all-time-stats",
       "source": "./",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "description": "Spotify all-time stats from your data download: top artists and songs of all time, minutes, year-by-year, play counts for any song, a shareable page and CSV export."
     }
   ]

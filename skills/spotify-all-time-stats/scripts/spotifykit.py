@@ -12,7 +12,7 @@ import re
 import sys
 import zipfile
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 UTC = dt.timezone.utc
 
 
